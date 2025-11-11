@@ -1,0 +1,10 @@
+server:
+  port: 8090
+
+# base URL where your existing knowledge service (Project A) is reachable
+knowledge:
+  base: ${KNOWLEDGE_BASE:http://localhost:8080}
+
+# Optional webhook secret (if you use GitHub webhook signing)
+webhook:
+  secret: ${WEBHOOK_SECRET:}
